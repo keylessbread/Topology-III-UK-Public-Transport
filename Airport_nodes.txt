@@ -1,0 +1,50 @@
+1066,   57.01327, -7.26597, Barra Airport, BRR
+2291,   58.95470, -2.90130, Kirkwall Airport, KOI
+4576,   57.47254, -7.37784, Benbecula Airport,  BEB
+4843,   53.48587, -1.00908, Dorcaster Sheffield, DSA
+11927,  50.95022, -1.36006, Southampton Airport, SOU
+12630,  51.39843, -3.33895, Cardiff Airport, CWL
+16425,  51.34626,  1.35808, Manston In'tl Air, MSE
+17510,  53.36167, -2.27179, Manchester Airport, MAN
+19364,  55.50893, -4.61103, Glasgow Prestwick, PIK
+21480 , 53.33770, -2.85513, Liverpool John Lennon, LPL
+22267 , 59.87776, -1.28882, Sumburgh Airport, LSI
+22446 , 52.45226, -1.73249, Birmingham Airport, BHX
+23401 , 58.21061, -6.32324, Stornoway Airport, SYY
+25716 , 57.20086, -2.20273, Aberdeen In'tl Air, ABZ
+26855 , 53.86879, -1.66007, Leeds Bradford Air, LBA
+27499 , 53.58107, -0.34978, Humberside Airport, HUY
+28163 , 55.03722, -1.70973, Newcastle Airport, NCL
+28978 , 53.77801, -3.04172, Blackpool Airport, BLK
+30166 , 54.51098, -1.43314, Teeside In'tl Airport, MME
+31272 , 54.51098, -1.43314, East Midlands Airport, EMA
+31874 , 51.89058,  0.26044, London Stansted Airport, STN
+33406 , 51.38667, -2.71093, Bristol Airport, BRS
+33665 , 56.45306, -3.01317, Dundee Airport, DND
+35080 , 52.66794,  1.27380, Norwich Airport, NWI
+35514 , 53.25473, -4.53399, Caernarfon Airport, CEG
+35785 , 51.89598, -2.17217, Gloucestershire Air, GLO
+36746 , 51.88039, -0.37501, London Luton Airport, LTN
+38731 , 51.83287, -1.31236, Oxford Airport, OXF
+40906 , 55.94921, -3.36508, Edinburgh Airport, EDI
+41487 , 51.15669, -0.16282, Gatwick Airport, LGW
+42649 , 51.47177, -0.46991, Heathrow Airport, LHR
+44164 , 51.50441,  0.04982, London City Airport, LCY
+45804 , 57.53989, -4.06224, Highlands & Islands, VLY
+46311 , 55.86459, -4.43204, Glasgow Airport, GLA
+46686 , 58.45296, -3.09233, Wick John O'Groats, WIC
+47111 , 50.73105, -3.41662, Exeter Airport, EXT
+48332 , 55.68560, -6.24710, Islay Airport, ILY
+49166 , 50.77740, -1.83330, Bournemouth Airport, BOH
+51062 , 50.44727, -5.00531, Cornwall Air Newquay, NQY    
+65638 , 59.36842, -2.43194, North Ronaldsay Air, NRL    
+71220 , 59.35166, -2.89949, Papa Westray Airport, PPW
+71567 , 56.49876, -6.87930, Tiree Airport, TRE    
+150694, 55.43695, -5.66255, Campbeltown Airport, CAL  
+161285, 59.35111, -2.95171, Westray Airport, WRY
+163007, 52.36785, -1.47490, Coventry Aeroplan club, CVT
+170279, 49.91378, -6.29453, Saint Mary's Airport, ISC
+179772, 59.25256, -2.57494, Sanday Airport, NDY
+203010, 59.19264, -2.76928, Eday Airport, EOI
+239917, 59.15393, -2.64025, Stronsay Airport, SOY
+246179, 50.42245, -4.11010, Plymouth City Airport, PLH
